@@ -1,34 +1,30 @@
-# Khilona — Landing Page 🐰
+# Khilona — Landing Page (React + Vite)
 
-Official landing page for **Khilona** — personalised name labels, water bottles and educational toys for kids.
+Personalised name labels, water bottles & educational toys for kids.
 
-**Tagline:** *For their little world.*
+## Run locally
+```bash
+npm install
+npm run dev
+```
 
-## What's here
-- `index.html` — the complete landing page (single file, fonts and logo embedded, no build step needed).
+## Push to GitHub
+```bash
+# create an empty repo on github.com first (e.g. "khilona"), then:
+git remote add origin https://github.com/YOUR_USERNAME/khilona.git
+git branch -M main
+git push -u origin main
+```
 
-## View it locally
-Just open `index.html` in any web browser.
+## Deploy on Vercel
+1. Go to https://vercel.com/new and sign in with GitHub
+2. Import the `khilona` repository
+3. Vercel auto-detects Vite — just click **Deploy**
+   (Framework: Vite · Build: `npm run build` · Output: `dist`)
+4. Your site goes live at `https://khilona.vercel.app` (or a custom domain)
 
-## Deploy free with GitHub Pages
-1. Push these files to a GitHub repository (e.g. `khilona-website`).
-2. In the repo, go to **Settings → Pages**.
-3. Under **Branch**, choose `main` and `/ (root)`, then **Save**.
-4. After a minute your site is live at `https://<your-username>.github.io/khilona-website/`.
-
-(GitHub Pages serves `index.html` as the homepage automatically.)
-
-## Contact / order
-- WhatsApp: +91 75598 08149
-- Email: khilona2026@gmail.com
-- Instagram: https://www.instagram.com/mykhilona/
-
-## Brand
-- Colours: `#EF5194` (Bubblegum) · `#E0E885` (Lime Pop) · `#02A6ED` (Sky Splash)
-- Fonts: Takeshi DEMO (display) · Poppins (body)
-
-## To do before going fully live
-- Replace the placeholder domain `khilona.example` in the SEO meta tags with your real domain.
-
----
-© 2026 Khilona. Made with love in India.
+Alternatively, deploy straight from the CLI without GitHub:
+```bash
+npm i -g vercel
+vercel
+```
